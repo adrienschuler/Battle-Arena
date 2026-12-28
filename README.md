@@ -132,7 +132,7 @@ Thanks to [Lorc](http://www.reddit.com/r/IndieGaming/comments/ifmie/i_made_700_r
 
 (The MIT License)
 
-Copyright (c) 2012 adrien.schuler+github@gmail.com
+Copyright (c) 2012 
 
 Permission is hereby granted, free of charge, to any person obtaining
 a copy of this software and associated documentation files (the
